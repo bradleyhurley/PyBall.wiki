@@ -3,7 +3,7 @@
 | --------- | ----------| ------ |
 |conference| /v1/conferences | ✔️ |
 |conference| /v1/conferences/{conferenceId} | ✔️ |
-|config| /v1/gameStatus | ❌ |
+|config| /v1/gameStatus | ✔️ |
 |config| /v1/gameTypes | ✔️ |
 |config| /v1/languages | ✔️ |
 |config| /v1/leagueLeaderTypes | ✔️ |
