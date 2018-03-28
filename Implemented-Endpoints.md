@@ -47,7 +47,7 @@
 |league | /v1/league/allStarBallot | ❌ |
 |league | /v1/league/{leagueId}/allStarBallot | ❌ |
 |person| /v1/people | ✔️ |
-|person| /v1/people/{[ersonId}/stats/game/{gamePk} | ❌ |
+|person| /v1/people/{personId}/stats/game/{gamePk} | ❌ |
 |schedule | /v1/schedule/games/tied | ❌ |
 |schedule | /v1/schedule/postseason | ❌ |
 |schedule | /v1/schedule/postseason/series | ❌ |
