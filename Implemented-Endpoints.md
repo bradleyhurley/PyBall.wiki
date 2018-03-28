@@ -55,8 +55,8 @@
 |schedule | /v1/schedule/{scheduleType} | ❌ |
 |season| /v1/seasons | ❌ |
 |season| /v1/season/{seasonId} | ❌ |
-|sports| /v1/sports | ❌ |
-|sports| /v1/sports/{sportId} | ❌ |
+|sports| /v1/sports | ✔️ |
+|sports| /v1/sports/{sportId} | ✔️ |
 |standings| /v1/standings/{standingsType} | ❌ |
 |stats| /v1/stats | ❌ |
 |stats| /v1/stats/leaders | ❌ |
