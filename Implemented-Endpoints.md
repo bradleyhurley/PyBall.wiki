@@ -13,7 +13,7 @@
 |config| /v1/rosterTypes | ✔️ |
 |config| /v1/scheduleEventTypes | ✔️ |
 |config| /v1/situationCodes | ✔️ |
-|config | /v1/standingsTypes | ❌ |
+|config | /v1/standingsTypes | ✔️ |
 |config | /v1/statsGroups | ✔️ |
 |config | /v1/statsTypes | ✔️ |
 |division| /v1/divisions | ✔️ |
