@@ -65,5 +65,5 @@
 |team| /v1/teams/{teamId}/affiliates | ✔️ |
 |team| /v1/teams/{teamId}/coaches | ✔️ |
 |team| /v1/teams/{teamId}/leaders| ❌ |
-|team| /v1/teams/{teamId}/roster/{rosterType} | ❌ |
+|team| /v1/teams/{teamId}/roster/{rosterType} | ✔️ |
 |venue| /v1/venues | ✔️ |
