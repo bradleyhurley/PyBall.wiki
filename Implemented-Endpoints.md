@@ -57,7 +57,7 @@
 |season| /v1/season/{seasonId} | ❌ |
 |sports| /v1/sports | ✔️ |
 |sports| /v1/sports/{sportId} | ✔️ |
-|standings| /v1/standings/{standingsType} | ❌ |
+|standings| /v1/standings/{standingsType} | ✔️ |
 |stats| /v1/stats | ❌ |
 |stats| /v1/stats/leaders | ❌ |
 |team| /v1/teams | ✔️ |
