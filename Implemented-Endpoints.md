@@ -18,10 +18,9 @@
 |config | /v1/statsTypes | ✔️ |
 |division| /v1/divisions | ✔️ |
 |division| /v1/divisions/{divisionId} | ✔️ |
-|draft| /v1/draft | ❌ |
-|draft| /v1/draft/prospects | ❌ |
 |draft| /v1/draft/prospects/{year} | ✔️ |
 |draft| /v1/draft/{year} | ✔️ |
+|draft| /v1/draft/{year}/latest | ✔️ |
 |game| /v1.1/game/{game_pk}/feed/live | ❌ |
 |game| /v1.1/game/{game_pk}/feed/live/diffPatch | ❌ |
 |game| /v1.1/game/{game_pk}/feed/live/timestamps | ❌ |
