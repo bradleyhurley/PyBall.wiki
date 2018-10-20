@@ -60,7 +60,6 @@
 |stats| /v1/stats | ❌ |
 |stats| /v1/stats/leaders | ❌ |
 |team| /v1/teams | ✔️ |
-|team| /v1/teams/affiliates | ❌ |
 |team| /v1/teams/{teamId}/affiliates | ✔️ |
 |team| /v1/teams/{teamId}/coaches | ✔️ |
 |team| /v1/teams/{teamId}/leaders| ❌ |
